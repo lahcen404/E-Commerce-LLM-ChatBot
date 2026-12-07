@@ -1,0 +1,84 @@
+
+services:
+
+  # Model development and training
+  jupyter:
+    build:
+      context: .
+      dockerfile: docker/jupyter/Dockerfile
+
+    container_name: ecommerce-llm-jupyter
+
+    ports:
+      - "8888:8888"
+
+    volumes:
+      - .:/workspace
+      - huggingface_cache:/root/.cache/huggingface
+
+    working_dir: /workspace
+
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --allow-root
+      - --ServerApp.token=${JUPYTER_TOKEN}
+
+    shm_size: "4gb"
+
+    restart: unless-stopped
+
+  # Chatbot backend
+  api:
+    build:
+      context: .
+      dockerfile: docker/api/Dockerfile
+
+    container_name: ecommerce-llm-api
+
+    ports:
+      - "8000:8000"
+
+    depends_on:
+      - vllm
+
+    environment:
+      MODEL_API_URL: http://vllm:8000/v1
+
+    profiles:
+      - deployment
+
+  # Model inference
+  vllm:
+    image: ${VLLM_IMAGE:-vllm/vllm-openai:latest}
+
+    container_name: ecommerce-llm-vllm
+
+    ports:
+      - "8001:8000"
+
+    volumes:
+      - huggingface_cache:/root/.cache/huggingface
+      - ./models:/models
+
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+
+    command:
+      - Qwen/Qwen2.5-1.5B-Instruct
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+
+    profiles:
+      - deployment
+
+volumes:
+  huggingface_cache:

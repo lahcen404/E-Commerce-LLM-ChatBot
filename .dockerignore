@@ -1,0 +1,20 @@
+
+.git
+.gitignore
+.env
+
+.venv
+venv
+__pycache__
+*.pyc
+.ipynb_checkpoints
+
+# Large files are mounted as volumes
+data/
+models/
+results/
+
+# Logs and temporary files
+*.log
+.cache/
+huggingface_cache/
