@@ -1,0 +1,122 @@
+
+# =========================
+# Environment variables / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =========================
+# Datasets
+# =========================
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/splits/*
+!data/splits/.gitkeep
+
+# =========================
+# Models and checkpoints
+# =========================
+models/base/*
+!models/base/.gitkeep
+
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+
+models/lora/*
+!models/lora/.gitkeep
+
+models/qlora/*
+!models/qlora/.gitkeep
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# =========================
+# Results and logs
+# =========================
+results/logs/*
+!results/logs/.gitkeep
+
+results/metrics/*
+!results/metrics/.gitkeep
+
+results/plots/*
+!results/plots/.gitkeep
+
+results/comparisons/*
+!results/comparisons/.gitkeep
+
+*.log
+logs/
+
+# =========================
+# Hugging Face cache
+# =========================
+.cache/
+huggingface_cache/
+models--*/
+
+# =========================
+# Docker
+# =========================
+*.pid
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# Operating system
+# =========================
+.DS_Store
+Thumbs.db
+*~
+
+# =========================
+# Testing and coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
