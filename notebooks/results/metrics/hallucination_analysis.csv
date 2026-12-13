@@ -1,0 +1,4 @@
+Model,Hallucinations,No Hallucinations,Evaluated,Hallucination_Rate_%
+BASE,0,0,0,
+LORA,0,0,0,
+QLORA,0,0,0,
