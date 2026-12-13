@@ -60,7 +60,6 @@ outputs/         LoRA and QLoRA adapters and checkpoints
 results/         Model comparisons and evaluation metrics
 deployment/      FastAPI API, Streamlit UI, and vLLM launcher
 docker/          Jupyter and API container definitions
-tests/           Data and model tests
 docs/            Additional project documentation
 ```
 
