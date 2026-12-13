@@ -1,3 +1,4 @@
+
 import time
 
 import requests
@@ -42,14 +43,26 @@ def health_check():
 def chat(request: ChatRequest):
     start_time = time.time()
 
+    # Build the conversation history
+    conversation = [
+        {
+            "role": message.role,
+            "content": message.content,
+        }
+        for message in request.messages
+    ]
+
+    # Add the current user message
+    conversation.append(
+        {
+            "role": "user",
+            "content": request.message,
+        }
+    )
+
     payload = {
         "model": MODEL_NAME,
-        "messages": [
-            {
-                "role": "user",
-                "content": request.message,
-            }
-        ],
+        "messages": conversation,
         "temperature": request.temperature,
         "max_tokens": request.max_tokens,
     }
