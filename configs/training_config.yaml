@@ -1,0 +1,25 @@
+lora:
+  output_dir: outputs/lora-qwen2.5-1.5b
+  num_train_epochs: 10
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  learning_rate: 0.0002
+  warmup_ratio: 0.03
+  bf16: true
+  fp16: false
+  max_seq_length: 640
+  logging_steps: 50
+
+qlora:
+  output_dir: outputs/qlora-qwen2.5-1.5b
+  num_train_epochs: 10
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+  warmup_ratio: 0.03
+  bf16: true
+  fp16: false
+  max_seq_length: 640
+  logging_steps: 50
