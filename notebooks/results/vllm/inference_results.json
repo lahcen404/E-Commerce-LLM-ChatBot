@@ -1,0 +1,72 @@
+[
+    {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "prompt": "Where is my order? I placed it three days ago, but I have not received it.",
+        "response": "I'm sorry to hear that you haven't received your order yet. Here are some steps you can take:\n\n1. Check the status of your order: Most online stores will provide an option for you to check the status of your order. This will give you an idea of when your order should be delivered.\n\n2. Contact customer service: If you're still unable to locate your order after checking its status, contact the customer service team of the store where you made the purchase. They may be able to help you track your order or offer a refund if necessary.\n\n3. Keep track of shipping updates: Make sure to keep an eye on any shipping updates provided by the store. Many stores send out notifications about the progress of your order and when it's expected to arrive.\n\n4. Consider returning or exchanging the item: If your order has arrived and you're not satisfied with the product, consider returning or exchanging it for a different item from the same store.\n\nRemember to always read the terms and conditions of the store before making a purchase, as they may specify how long the delivery time frame is and what happens in case of delays.",
+        "latency_seconds": 1.9460252700082492,
+        "prompt_tokens": 48,
+        "completion_tokens": 228,
+        "total_tokens": 276,
+        "tokens_per_second": 117.16189070814764,
+        "finish_reason": "stop"
+    },
+    {
+        "model": "qlora-ecommerce",
+        "prompt": "Where is my order? I placed it three days ago, but I have not received it.",
+        "response": "I apologize for any inconvenience caused. To assist you better, could you please provide me with some more details about your order? Specifically, what was the order number or reference code associated with it? This will help us locate and track your order accurately. Thank you for your cooperation!",
+        "latency_seconds": 0.5944113040168304,
+        "prompt_tokens": 48,
+        "completion_tokens": 57,
+        "total_tokens": 105,
+        "tokens_per_second": 95.8931965371676,
+        "finish_reason": "stop"
+    },
+    {
+        "model": "qlora-ecommerce",
+        "prompt": "My order has not arrived. Can you help me?",
+        "response": "I'm sorry to hear that your order hasn't arrived yet. I understand how frustrating this can be for you. To assist you better, could you please provide some more details about the specific order and any other relevant information such as the shipping address or tracking number? With this additional information, we will do our best to locate your order and ensure it is delivered promptly. Thank you for reaching out to us!",
+        "latency_seconds": 0.8319007070094813,
+        "prompt_tokens": 40,
+        "completion_tokens": 83,
+        "total_tokens": 123,
+        "tokens_per_second": 99.7715223711837,
+        "finish_reason": "stop",
+        "category": "ORDER"
+    },
+    {
+        "model": "qlora-ecommerce",
+        "prompt": "I returned my product two weeks ago, but I still have not received my refund.",
+        "response": "I apologize for any inconvenience you may be experiencing with your refund request. To help me assist you better, could you please provide some additional information? For example, what is the reason for your return and when did you make the initial purchase? This will allow me to investigate the situation further and ensure that your refund is processed promptly and accurately. Thank you for your cooperation!",
+        "latency_seconds": 0.7595857529959176,
+        "prompt_tokens": 46,
+        "completion_tokens": 75,
+        "total_tokens": 121,
+        "tokens_per_second": 98.73802885874176,
+        "finish_reason": "stop",
+        "category": "REFUND"
+    },
+    {
+        "model": "qlora-ecommerce",
+        "prompt": "I was charged twice for the same order. What should I do?",
+        "response": "It's possible that you may have been charged twice for the same order due to various reasons such as incorrect billing information or duplicate orders being placed. Here are some steps you can take to resolve this issue:\n\n1. Verify Billing Information: Double-check your billing details, including the name, address, and payment method used during the purchase process. Ensure there are no errors in any of these fields.\n\n2. Contact Customer Support: Reach out to our customer support team directly. Provide them with all the necessary information about the duplicate charge, including the order number(s) and any relevant transaction history. They will be able to investigate the matter further and assist you in resolving the issue promptly.\n\n3. Review Order History: Check your account history on our website or app to ensure that there are no duplicate charges associated with the specific order you're concerned about. Look for any discrepancies or duplicates that might have occurred during the checkout process.\n\n4. Request Refund or Credit Adjustment: If you find that you were indeed charged twice for the same order, politely request a refund or credit adjustment from our customer support team. Explain the situation clearly and provide any supporting documentation if needed. Our team will work diligently to resolve the issue and rectify the error.\n\n5. Follow Up: After submitting your request, keep an eye on the progress and resolution of the duplicate charge. Make sure to follow up periodically until the issue is resolved completely. This helps us understand the situation better and ensures that we address any remaining concerns.\n\nRemember, it's important to act quickly when encountering duplicate charges to avoid potential complications or disputes. By taking these proactive measures, you'll be well-equipped to resolve the issue efficiently and maintain a positive relationship with our company.",
+        "latency_seconds": 3.355962828005431,
+        "prompt_tokens": 43,
+        "completion_tokens": 344,
+        "total_tokens": 387,
+        "tokens_per_second": 102.50411510202916,
+        "finish_reason": "stop",
+        "category": "PAYMENT"
+    },
+    {
+        "model": "qlora-ecommerce",
+        "prompt": "I cannot log into my account. How can I recover access?",
+        "response": "If you're having trouble logging into your account and need to recover access, there are several steps you can take:\n\n1. Check for any error messages: Look at the login page or email confirmation screen for any error messages that may provide clues about what went wrong.\n2. Verify your email address: Make sure you have entered your correct email address when creating your account. If it's incorrect, you won't be able to log in until you update it.\n3. Reset password: If you don't remember your password, try clicking on the \"Forgot Password\" link provided on the login page. This will guide you through the process of resetting your password using either an email address associated with your account or a security question.\n4. Contact customer support: If you've tried all the above steps and still haven't been able to regain access to your account, reach out to our customer support team. They can assist you further and help resolve any issues preventing you from accessing your account.\n\nRemember to keep your account information secure and avoid sharing sensitive details like passwords or personal identification numbers (PINs) with anyone else. By taking these precautions, you'll ensure that your account remains safe and accessible.",
+        "latency_seconds": 2.3513878230005503,
+        "prompt_tokens": 42,
+        "completion_tokens": 240,
+        "total_tokens": 282,
+        "tokens_per_second": 102.06738235708889,
+        "finish_reason": "stop",
+        "category": "ACCOUNT"
+    }
+]

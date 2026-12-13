@@ -1,0 +1,8 @@
+model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+  type: "causal_lm"
+  trust_remote_code: false
+
+loading:
+  torch_dtype: "bfloat16"
+  device_map: "auto"
